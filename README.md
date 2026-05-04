@@ -213,7 +213,7 @@ Aplikasi mendukung beberapa akun pengguna dalam satu browser:
 |--|--|
 | **Klien** | UMKM Resep Mom |
 | **Developer** | Bicara Digital |
-| **Tahun** | 2025 |
+| **Tahun** | 2024 |
 
 **Bicara Digital** adalah tim pengembang digital yang berfokus pada solusi teknologi praktis untuk UMKM Indonesia.
 
